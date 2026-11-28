@@ -3,85 +3,12 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "aacff8c"
+    "commit": "0c00fa1"
   },
-  "generated_at": "2026-11-28T16:45:57.041949Z",
+  "generated_at": "2026-11-28T17:03:03.933755Z",
   "data": {
-    "count": 9,
+    "count": 8,
     "picks": [
-      {
-        "id": 56,
-        "schema_version": "1.0.0",
-        "created_with": {
-          "engine_version": "1.0.0",
-          "rules_version": "1.0.7"
-        },
-        "created_at": "2026-06-01T00:53:34.085948Z",
-        "author": "CodeButter96",
-        "issue_number": 83,
-        "ticker": "442580",
-        "country": "KR",
-        "market": "KOSPI",
-        "entry": {
-          "date": "2026-06-01",
-          "source": "google_sheets",
-          "price": 119275.0
-        },
-        "target": {
-          "return_rate": 0.6,
-          "price": 190840.0
-        },
-        "duration": {
-          "days": 180,
-          "deadline": "2026-11-28"
-        },
-        "status": {
-          "current": "active",
-          "history": [
-            {
-              "status": "pending_entry",
-              "at": "2026-06-01T00:53:34.085948Z",
-              "engine_version": "1.0.0",
-              "reason": "initial_registration"
-            },
-            {
-              "status": "active",
-              "at": "2026-06-01T12:45:26.548278Z",
-              "engine_version": "1.0.0",
-              "reason": "entry_locked_first_judgment_close"
-            }
-          ]
-        },
-        "progress": {
-          "updated_at": "2026-11-28",
-          "current": {
-            "close": 64575.0,
-            "return_rate": -0.458604
-          },
-          "highest": {
-            "close": 148000.0,
-            "close_date": "2026-06-22",
-            "return_rate": 0.24083
-          },
-          "lowest": {
-            "close": 119275.0,
-            "close_date": "2026-06-01",
-            "return_rate": 0.0
-          },
-          "distance_to_target": 1.058604,
-          "error_count": 0
-        },
-        "votes": {
-          "likes": 0,
-          "dislikes": 0,
-          "last_synced": "2026-06-01T00:53:34.085948Z"
-        },
-        "extensions": {
-          "entry_lock": "first_judgment_close"
-        },
-        "instrument_name": "PLUS Global HBM",
-        "author_note": "_No response_"
-      },
       {
         "id": 66,
         "schema_version": "1.0.0",
@@ -126,7 +53,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 33600.0,
             "return_rate": -0.31218
@@ -199,7 +126,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 8600.0,
             "return_rate": -0.337952
@@ -272,7 +199,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 1110000.0,
             "return_rate": -0.584736
@@ -418,7 +345,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 1110000.0,
             "return_rate": -0.492455
