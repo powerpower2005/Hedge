@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "commit": "4ba6dcf"
   },
-  "generated_at": "2026-11-29T07:58:14.841214Z",
+  "generated_at": "2026-11-29T09:11:39.489548Z",
   "data": {
     "count": 8,
     "picks": [
@@ -272,7 +272,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 48.85,
             "return_rate": -0.367146
@@ -418,10 +418,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
-            "close": 646.95,
-            "return_rate": -0.336842
+            "close": 645.4,
+            "return_rate": -0.338431
           },
           "highest": {
             "close": 1097.39,
@@ -433,7 +433,7 @@
             "close_date": "2026-07-04",
             "return_rate": 0.0
           },
-          "distance_to_target": 0.836842,
+          "distance_to_target": 0.838431,
           "error_count": 0
         },
         "votes": {
@@ -491,7 +491,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 77.68,
             "return_rate": -0.030212
@@ -564,7 +564,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-11-28",
+          "updated_at": "2026-11-29",
           "current": {
             "close": 36.57,
             "return_rate": -0.629295
