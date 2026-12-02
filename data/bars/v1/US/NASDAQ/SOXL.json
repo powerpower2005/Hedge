@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "8aed156"
+    "commit": "61faac7"
   },
-  "generated_at": "2026-12-01T11:23:20.863152Z",
+  "generated_at": "2026-12-02T17:57:43.225979Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
     "ticker": "SOXL"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "bars": [
     {
       "date": "2026-10-13",
@@ -285,6 +285,14 @@
       "low": 38.34,
       "close": 39.6,
       "volume": 268399336.0
+    },
+    {
+      "date": "2026-12-01",
+      "open": 42.25,
+      "high": 46.4,
+      "low": 41.22,
+      "close": 45.67,
+      "volume": 274706386.0
     }
   ],
   "finance_symbol": "NYSEARCA:SOXL"
