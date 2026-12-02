@@ -3,11 +3,11 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "bb450c0"
+    "commit": "c89c19e"
   },
-  "generated_at": "2026-12-02T11:39:56.770914Z",
+  "generated_at": "2026-12-02T15:11:37.559777Z",
   "data": {
-    "count": 8,
+    "count": 9,
     "picks": [
       {
         "id": 66,
@@ -592,6 +592,55 @@
         },
         "instrument_name": "Direxion Daily Semiconductor Bull 3X ETF",
         "author_note": "Go"
+      },
+      {
+        "id": 87,
+        "schema_version": "1.0.0",
+        "created_with": {
+          "engine_version": "1.0.0",
+          "rules_version": "1.0.7"
+        },
+        "created_at": "2026-12-02T15:11:37.559703Z",
+        "author": "soxlsoxl",
+        "issue_number": 150,
+        "ticker": "MSFT",
+        "country": "US",
+        "market": "NASDAQ",
+        "entry": {
+          "date": "2026-12-02",
+          "source": "google_sheets",
+          "pending": true
+        },
+        "target": {
+          "return_rate": 0.1
+        },
+        "duration": {
+          "days": 90
+        },
+        "status": {
+          "current": "pending_entry",
+          "history": [
+            {
+              "status": "pending_entry",
+              "at": "2026-12-02T15:11:37.559703Z",
+              "engine_version": "1.0.0",
+              "reason": "initial_registration"
+            }
+          ]
+        },
+        "progress": {
+          "error_count": 0
+        },
+        "votes": {
+          "likes": 0,
+          "dislikes": 0,
+          "last_synced": "2026-12-02T15:11:37.559703Z"
+        },
+        "extensions": {
+          "entry_lock": "first_judgment_close"
+        },
+        "instrument_name": "Microsoft Corp",
+        "author_note": "_No response_"
       }
     ]
   }
