@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "7bc536a"
+    "commit": "8c67af2"
   },
-  "generated_at": "2026-12-02T23:54:12.658154Z",
+  "generated_at": "2026-12-03T21:57:25.381814Z",
   "instrument": {
     "country": "US",
     "market": "NYSE",
@@ -524,7 +524,7 @@
       "high": 82.23,
       "low": 79.55,
       "close": 79.81,
-      "volume": 5866169.0
+      "volume": 5950256.0
     }
   ],
   "finance_symbol": "NYSE:XYZ"
