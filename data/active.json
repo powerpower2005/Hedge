@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "986f742"
+    "commit": "b650817"
   },
-  "generated_at": "2026-12-03T12:58:54.924953Z",
+  "generated_at": "2026-12-03T13:37:52.534727Z",
   "data": {
     "count": 9,
     "picks": [
@@ -128,8 +128,8 @@
         "progress": {
           "updated_at": "2026-12-03",
           "current": {
-            "close": 8780.0,
-            "return_rate": -0.324095
+            "close": 8940.0,
+            "return_rate": -0.311778
           },
           "highest": {
             "close": 14750.0,
@@ -141,7 +141,7 @@
             "close_date": "2026-06-27",
             "return_rate": 0.0
           },
-          "distance_to_target": 1.324095,
+          "distance_to_target": 1.311778,
           "error_count": 0
         },
         "votes": {
@@ -201,8 +201,8 @@
         "progress": {
           "updated_at": "2026-12-03",
           "current": {
-            "close": 1291000.0,
-            "return_rate": -0.517022
+            "close": 1337000.0,
+            "return_rate": -0.499813
           },
           "highest": {
             "close": 2673000.0,
@@ -214,7 +214,7 @@
             "close_date": "2026-06-27",
             "return_rate": 0.0
           },
-          "distance_to_target": 1.517022,
+          "distance_to_target": 1.499813,
           "error_count": 0
         },
         "votes": {
@@ -347,8 +347,8 @@
         "progress": {
           "updated_at": "2026-12-03",
           "current": {
-            "close": 1291000.0,
-            "return_rate": -0.409694
+            "close": 1337000.0,
+            "return_rate": -0.38866
           },
           "highest": {
             "close": 2425000.0,
@@ -360,7 +360,7 @@
             "close_date": "2026-07-03",
             "return_rate": 0.0
           },
-          "distance_to_target": 0.809694,
+          "distance_to_target": 0.78866,
           "error_count": 0
         },
         "votes": {
