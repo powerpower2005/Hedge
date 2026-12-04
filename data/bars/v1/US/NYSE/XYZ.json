@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "8c67af2"
+    "commit": "a6702fc"
   },
-  "generated_at": "2026-12-03T21:57:25.381814Z",
+  "generated_at": "2026-12-04T02:52:18.578021Z",
   "instrument": {
     "country": "US",
     "market": "NYSE",
     "ticker": "XYZ"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "bars": [
     {
       "date": "2026-09-02",
@@ -525,6 +525,14 @@
       "low": 79.55,
       "close": 79.81,
       "volume": 5950256.0
+    },
+    {
+      "date": "2026-12-03",
+      "open": 77.5,
+      "high": 78.33,
+      "low": 74.89,
+      "close": 78.12,
+      "volume": 8774965.0
     }
   ],
   "finance_symbol": "NYSE:XYZ"
