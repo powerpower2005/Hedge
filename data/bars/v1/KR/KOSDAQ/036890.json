@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "b650817"
+    "commit": "4c31cc3"
   },
-  "generated_at": "2026-12-03T13:38:15.242959Z",
+  "generated_at": "2026-12-06T17:20:55.712809Z",
   "instrument": {
     "country": "KR",
     "market": "KOSDAQ",
     "ticker": "036890"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "bars": [
     {
       "date": "2026-06-25",
@@ -885,6 +885,14 @@
       "low": 8680.0,
       "close": 8940.0,
       "volume": 44323.0
+    },
+    {
+      "date": "2026-12-04",
+      "open": 9390.0,
+      "high": 9390.0,
+      "low": 8550.0,
+      "close": 8630.0,
+      "volume": 99432.0
     }
   ],
   "finance_symbol": "KOSDAQ:036890"
