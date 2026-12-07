@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "4f976b1"
+    "commit": "b9d7dbe"
   },
-  "generated_at": "2026-12-05T03:59:57.103398Z",
+  "generated_at": "2026-12-07T11:01:28.555807Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
@@ -876,7 +876,7 @@
       "high": 743.43,
       "low": 705.61,
       "close": 727.08,
-      "volume": 35380456.0
+      "volume": 36435987.0
     }
   ],
   "finance_symbol": "NASDAQ:MU"
