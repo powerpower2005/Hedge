@@ -3,11 +3,11 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "0ae7e83"
+    "commit": "07bb5e1"
   },
-  "generated_at": "2026-12-08T23:58:13.288590Z",
+  "generated_at": "2026-12-09T07:22:04.764962Z",
   "data": {
-    "count": 9,
+    "count": 8,
     "picks": [
       {
         "id": 66,
@@ -272,10 +272,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-08",
+          "updated_at": "2026-12-09",
           "current": {
-            "close": 47.02,
-            "return_rate": -0.390854
+            "close": 48.19,
+            "return_rate": -0.375696
           },
           "highest": {
             "close": 84.25,
@@ -287,7 +287,7 @@
             "close_date": "2026-06-30",
             "return_rate": 0.0
           },
-          "distance_to_target": 10.390854,
+          "distance_to_target": 10.375696,
           "error_count": 0
         },
         "votes": {
@@ -418,10 +418,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-08",
+          "updated_at": "2026-12-09",
           "current": {
-            "close": 678.12,
-            "return_rate": -0.304892
+            "close": 665.15,
+            "return_rate": -0.318186
           },
           "highest": {
             "close": 1097.39,
@@ -433,7 +433,7 @@
             "close_date": "2026-07-04",
             "return_rate": 0.0
           },
-          "distance_to_target": 0.804892,
+          "distance_to_target": 0.818186,
           "error_count": 0
         },
         "votes": {
@@ -446,79 +446,6 @@
         },
         "instrument_name": "Micron Technology Inc",
         "author_note": "마이크론 연말까지 존버(1500달러 목표), 현재 평단 1030"
-      },
-      {
-        "id": 82,
-        "schema_version": "1.0.0",
-        "created_with": {
-          "engine_version": "1.0.0",
-          "rules_version": "1.0.7"
-        },
-        "created_at": "2026-09-09T00:05:20.359958Z",
-        "author": "LimJunYeol",
-        "issue_number": 142,
-        "ticker": "XYZ",
-        "country": "US",
-        "market": "NYSE",
-        "entry": {
-          "date": "2026-09-09",
-          "source": "google_sheets",
-          "price": 80.1
-        },
-        "target": {
-          "return_rate": 0.3,
-          "price": 104.13
-        },
-        "duration": {
-          "days": 90,
-          "deadline": "2026-12-08"
-        },
-        "status": {
-          "current": "active",
-          "history": [
-            {
-              "status": "pending_entry",
-              "at": "2026-09-09T00:05:20.359958Z",
-              "engine_version": "1.0.0",
-              "reason": "initial_registration"
-            },
-            {
-              "status": "active",
-              "at": "2026-09-09T05:43:01.246151Z",
-              "engine_version": "1.0.0",
-              "reason": "entry_locked_first_judgment_close"
-            }
-          ]
-        },
-        "progress": {
-          "updated_at": "2026-12-08",
-          "current": {
-            "close": 77.87,
-            "return_rate": -0.02784
-          },
-          "highest": {
-            "close": 88.56,
-            "close_date": "2026-11-09",
-            "return_rate": 0.105618
-          },
-          "lowest": {
-            "close": 80.1,
-            "close_date": "2026-09-09",
-            "return_rate": 0.0
-          },
-          "distance_to_target": 0.32784,
-          "error_count": 0
-        },
-        "votes": {
-          "likes": 0,
-          "dislikes": 0,
-          "last_synced": "2026-09-09T00:05:20.359958Z"
-        },
-        "extensions": {
-          "entry_lock": "first_judgment_close"
-        },
-        "instrument_name": "Block Inc",
-        "author_note": "_No response_"
       },
       {
         "id": 84,
@@ -564,10 +491,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-08",
+          "updated_at": "2026-12-09",
           "current": {
-            "close": 33.36,
-            "return_rate": -0.661835
+            "close": 32.65,
+            "return_rate": -0.669032
           },
           "highest": {
             "close": 107.35,
@@ -579,7 +506,7 @@
             "close_date": "2026-10-19",
             "return_rate": 0.0
           },
-          "distance_to_target": 2.161835,
+          "distance_to_target": 2.169032,
           "error_count": 0
         },
         "votes": {
@@ -637,22 +564,22 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-08",
+          "updated_at": "2026-12-09",
           "current": {
-            "close": 458.57,
-            "return_rate": -0.035523
+            "close": 476.88,
+            "return_rate": 0.002987
           },
           "highest": {
-            "close": 476.54,
-            "close_date": "2026-12-02",
-            "return_rate": 0.002271
+            "close": 476.88,
+            "close_date": "2026-12-09",
+            "return_rate": 0.002987
           },
           "lowest": {
             "close": 475.46,
             "close_date": "2026-12-02",
             "return_rate": 0.0
           },
-          "distance_to_target": 0.135523,
+          "distance_to_target": 0.097013,
           "error_count": 0
         },
         "votes": {
