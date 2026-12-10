@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "022da91"
+    "commit": "2ad87ab"
   },
-  "generated_at": "2026-12-09T23:35:49.073283Z",
+  "generated_at": "2026-12-10T01:38:44.712545Z",
   "instrument": {
     "country": "KR",
     "market": "KOSPI",
@@ -14,14 +14,6 @@
   "source": "google_sheets_googfinance",
   "updated_at": "2026-12-09",
   "bars": [
-    {
-      "date": "2025-11-04",
-      "open": 611000.0,
-      "high": 614000.0,
-      "low": 583000.0,
-      "close": 586000.0,
-      "volume": 5969769.0
-    },
     {
       "date": "2025-11-05",
       "open": 563000.0,
