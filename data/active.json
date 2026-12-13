@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "f5506b6"
+    "commit": "ad5cad2"
   },
-  "generated_at": "2026-12-12T23:55:16.431229Z",
+  "generated_at": "2026-12-13T00:21:49.877969Z",
   "data": {
     "count": 8,
     "picks": [
@@ -53,7 +53,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-12",
+          "updated_at": "2026-12-13",
           "current": {
             "close": 28800.0,
             "return_rate": -0.41044
@@ -126,7 +126,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-12",
+          "updated_at": "2026-12-13",
           "current": {
             "close": 8050.0,
             "return_rate": -0.380293
@@ -199,7 +199,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-12",
+          "updated_at": "2026-12-13",
           "current": {
             "close": 1165000.0,
             "return_rate": -0.56416
@@ -345,7 +345,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-12",
+          "updated_at": "2026-12-13",
           "current": {
             "close": 1165000.0,
             "return_rate": -0.467307
