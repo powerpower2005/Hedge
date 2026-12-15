@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "dc86d95"
+    "commit": "258fcb2"
   },
-  "generated_at": "2026-12-14T10:22:08.974664Z",
+  "generated_at": "2026-12-15T16:19:46.110842Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
     "ticker": "TQQQ"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-14",
   "bars": [
     {
       "date": "2026-06-23",
@@ -981,6 +981,14 @@
       "low": 44.08,
       "close": 45.92,
       "volume": 95405548.0
+    },
+    {
+      "date": "2026-12-14",
+      "open": 46.16,
+      "high": 48.0,
+      "low": 44.04,
+      "close": 44.06,
+      "volume": 95498598.0
     }
   ],
   "finance_symbol": "NASDAQ:TQQQ"
