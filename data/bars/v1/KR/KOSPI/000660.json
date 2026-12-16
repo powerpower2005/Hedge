@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "aa0be36"
+    "commit": "ff1b32b"
   },
-  "generated_at": "2026-12-16T03:51:01.283179Z",
+  "generated_at": "2026-12-16T19:03:00.715968Z",
   "instrument": {
     "country": "KR",
     "market": "KOSPI",
     "ticker": "000660"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "bars": [
     {
       "date": "2025-11-11",
@@ -2149,6 +2149,14 @@
       "low": 1115000.0,
       "close": 1155000.0,
       "volume": 3342893.0
+    },
+    {
+      "date": "2026-12-16",
+      "open": 1110000.0,
+      "high": 1199000.0,
+      "low": 1101000.0,
+      "close": 1176000.0,
+      "volume": 3627056.0
     }
   ],
   "finance_symbol": "KRX:000660"
