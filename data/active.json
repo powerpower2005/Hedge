@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "837cd4d"
+    "commit": "aa0be36"
   },
-  "generated_at": "2026-12-16T03:37:25.999748Z",
+  "generated_at": "2026-12-16T03:50:25.400044Z",
   "data": {
     "count": 8,
     "picks": [
@@ -53,10 +53,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-15",
+          "updated_at": "2026-12-16",
           "current": {
-            "close": 29300.0,
-            "return_rate": -0.400205
+            "close": 29650.0,
+            "return_rate": -0.39304
           },
           "highest": {
             "close": 56400.0,
@@ -68,7 +68,7 @@
             "close_date": "2026-06-27",
             "return_rate": 0.0
           },
-          "distance_to_target": 1.400205,
+          "distance_to_target": 1.39304,
           "error_count": 0
         },
         "votes": {
@@ -126,10 +126,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-15",
+          "updated_at": "2026-12-16",
           "current": {
-            "close": 8460.0,
-            "return_rate": -0.34873
+            "close": 8420.0,
+            "return_rate": -0.351809
           },
           "highest": {
             "close": 14750.0,
@@ -141,7 +141,7 @@
             "close_date": "2026-06-27",
             "return_rate": 0.0
           },
-          "distance_to_target": 1.34873,
+          "distance_to_target": 1.351809,
           "error_count": 0
         },
         "votes": {
@@ -199,10 +199,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-15",
+          "updated_at": "2026-12-16",
           "current": {
-            "close": 1191000.0,
-            "return_rate": -0.554433
+            "close": 1155000.0,
+            "return_rate": -0.567901
           },
           "highest": {
             "close": 2673000.0,
@@ -214,7 +214,7 @@
             "close_date": "2026-06-27",
             "return_rate": 0.0
           },
-          "distance_to_target": 1.554433,
+          "distance_to_target": 1.567901,
           "error_count": 0
         },
         "votes": {
@@ -345,10 +345,10 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-15",
+          "updated_at": "2026-12-16",
           "current": {
-            "close": 1191000.0,
-            "return_rate": -0.455418
+            "close": 1155000.0,
+            "return_rate": -0.471879
           },
           "highest": {
             "close": 2425000.0,
@@ -360,7 +360,7 @@
             "close_date": "2026-07-03",
             "return_rate": 0.0
           },
-          "distance_to_target": 0.855418,
+          "distance_to_target": 0.871879,
           "error_count": 0
         },
         "votes": {
