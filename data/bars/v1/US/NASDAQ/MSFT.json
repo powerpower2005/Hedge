@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "cc6e4db"
+    "commit": "5d02516"
   },
-  "generated_at": "2026-12-16T10:01:49.433058Z",
+  "generated_at": "2026-12-17T02:56:56.882871Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
     "ticker": "MSFT"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "bars": [
     {
       "date": "2026-11-25",
@@ -117,6 +117,14 @@
       "low": 421.42,
       "close": 422.28,
       "volume": 31120701.0
+    },
+    {
+      "date": "2026-12-16",
+      "open": 423.4,
+      "high": 426.3,
+      "low": 418.67,
+      "close": 422.29,
+      "volume": 30454544.0
     }
   ],
   "finance_symbol": "NASDAQ:MSFT"
