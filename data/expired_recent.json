@@ -3,11 +3,11 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "c839715"
+    "commit": "22492b8"
   },
-  "generated_at": "2026-12-20T05:40:13.938399Z",
+  "generated_at": "2026-12-24T15:48:25.035764Z",
   "data": {
-    "count": 7,
+    "count": 10,
     "picks": [
       {
         "id": 78,
@@ -603,6 +603,261 @@
           "return_rate": -0.02784
         },
         "expired_at": "2026-12-09T07:22:04.764913Z"
+      },
+      {
+        "id": 66,
+        "schema_version": "1.0.0",
+        "created_with": {
+          "engine_version": "1.0.0",
+          "rules_version": "1.0.7"
+        },
+        "created_at": "2026-06-25T14:20:40.066264Z",
+        "author": "WookeyKim95",
+        "issue_number": 97,
+        "ticker": "178320",
+        "country": "KR",
+        "market": "KOSDAQ",
+        "entry": {
+          "date": "2026-06-27",
+          "source": "google_sheets",
+          "price": 48850.0
+        },
+        "target": {
+          "return_rate": 1.0,
+          "price": 97700.0
+        },
+        "duration": {
+          "days": 180,
+          "deadline": "2026-12-24"
+        },
+        "status": {
+          "current": "expired",
+          "history": [
+            {
+              "status": "pending_entry",
+              "at": "2026-06-25T14:20:40.066264Z",
+              "engine_version": "1.0.0",
+              "reason": "initial_registration"
+            },
+            {
+              "status": "active",
+              "at": "2026-06-27T01:51:31.678820Z",
+              "engine_version": "1.0.0",
+              "reason": "entry_locked_first_judgment_close"
+            },
+            {
+              "status": "expired",
+              "at": "2026-12-24T15:48:25.034661Z",
+              "engine_version": "1.0.0",
+              "reason": "deadline_passed_without_achievement"
+            }
+          ]
+        },
+        "progress": {
+          "updated_at": "2026-12-25",
+          "current": {
+            "close": 27000.0,
+            "return_rate": -0.447288
+          },
+          "highest": {
+            "close": 56400.0,
+            "close_date": "2026-07-02",
+            "return_rate": 0.154555
+          },
+          "lowest": {
+            "close": 48850.0,
+            "close_date": "2026-06-27",
+            "return_rate": 0.0
+          },
+          "distance_to_target": 1.447288,
+          "error_count": 0
+        },
+        "votes": {
+          "likes": 0,
+          "dislikes": 0,
+          "last_synced": "2026-06-25T14:20:40.066264Z"
+        },
+        "extensions": {
+          "entry_lock": "first_judgment_close"
+        },
+        "instrument_name": "Seojin System Co Ltd",
+        "author_note": "_No response_",
+        "expiry": {
+          "close": 27700.0,
+          "session_date": "2026-12-24",
+          "return_rate": -0.432958
+        },
+        "expired_at": "2026-12-24T15:48:25.034750Z"
+      },
+      {
+        "id": 67,
+        "schema_version": "1.0.0",
+        "created_with": {
+          "engine_version": "1.0.0",
+          "rules_version": "1.0.7"
+        },
+        "created_at": "2026-06-25T14:21:42.416130Z",
+        "author": "WookeyKim95",
+        "issue_number": 98,
+        "ticker": "036890",
+        "country": "KR",
+        "market": "KOSDAQ",
+        "entry": {
+          "date": "2026-06-27",
+          "source": "google_sheets",
+          "price": 12990.0
+        },
+        "target": {
+          "return_rate": 1.0,
+          "price": 25980.0
+        },
+        "duration": {
+          "days": 180,
+          "deadline": "2026-12-24"
+        },
+        "status": {
+          "current": "expired",
+          "history": [
+            {
+              "status": "pending_entry",
+              "at": "2026-06-25T14:21:42.416130Z",
+              "engine_version": "1.0.0",
+              "reason": "initial_registration"
+            },
+            {
+              "status": "active",
+              "at": "2026-06-27T01:51:31.678904Z",
+              "engine_version": "1.0.0",
+              "reason": "entry_locked_first_judgment_close"
+            },
+            {
+              "status": "expired",
+              "at": "2026-12-24T15:48:25.034769Z",
+              "engine_version": "1.0.0",
+              "reason": "deadline_passed_without_achievement"
+            }
+          ]
+        },
+        "progress": {
+          "updated_at": "2026-12-25",
+          "current": {
+            "close": 9210.0,
+            "return_rate": -0.290993
+          },
+          "highest": {
+            "close": 14750.0,
+            "close_date": "2026-07-02",
+            "return_rate": 0.135489
+          },
+          "lowest": {
+            "close": 12990.0,
+            "close_date": "2026-06-27",
+            "return_rate": 0.0
+          },
+          "distance_to_target": 1.290993,
+          "error_count": 0
+        },
+        "votes": {
+          "likes": 0,
+          "dislikes": 0,
+          "last_synced": "2026-06-25T14:21:42.416130Z"
+        },
+        "extensions": {
+          "entry_lock": "first_judgment_close"
+        },
+        "instrument_name": "Jinsung TEC",
+        "author_note": "_No response_",
+        "expiry": {
+          "close": 9180.0,
+          "session_date": "2026-12-24",
+          "return_rate": -0.293303
+        },
+        "expired_at": "2026-12-24T15:48:25.034796Z"
+      },
+      {
+        "id": 68,
+        "schema_version": "1.0.0",
+        "created_with": {
+          "engine_version": "1.0.0",
+          "rules_version": "1.0.7"
+        },
+        "created_at": "2026-06-26T03:35:42.637099Z",
+        "author": "chance0523",
+        "issue_number": 99,
+        "ticker": "000660",
+        "country": "KR",
+        "market": "KOSPI",
+        "entry": {
+          "date": "2026-06-27",
+          "source": "google_sheets",
+          "price": 2673000.0
+        },
+        "target": {
+          "return_rate": 1.0,
+          "price": 5346000.0
+        },
+        "duration": {
+          "days": 180,
+          "deadline": "2026-12-24"
+        },
+        "status": {
+          "current": "expired",
+          "history": [
+            {
+              "status": "pending_entry",
+              "at": "2026-06-26T03:35:42.637099Z",
+              "engine_version": "1.0.0",
+              "reason": "initial_registration"
+            },
+            {
+              "status": "active",
+              "at": "2026-06-27T01:51:31.679004Z",
+              "engine_version": "1.0.0",
+              "reason": "entry_locked_first_judgment_close"
+            },
+            {
+              "status": "expired",
+              "at": "2026-12-24T15:48:25.034811Z",
+              "engine_version": "1.0.0",
+              "reason": "deadline_passed_without_achievement"
+            }
+          ]
+        },
+        "progress": {
+          "updated_at": "2026-12-25",
+          "current": {
+            "close": 1178000.0,
+            "return_rate": -0.559297
+          },
+          "highest": {
+            "close": 2673000.0,
+            "close_date": "2026-06-27",
+            "return_rate": 0.0
+          },
+          "lowest": {
+            "close": 2673000.0,
+            "close_date": "2026-06-27",
+            "return_rate": 0.0
+          },
+          "distance_to_target": 1.559297,
+          "error_count": 0
+        },
+        "votes": {
+          "likes": 0,
+          "dislikes": 0,
+          "last_synced": "2026-06-26T03:35:42.637099Z"
+        },
+        "extensions": {
+          "entry_lock": "first_judgment_close"
+        },
+        "instrument_name": "SK Hynix Inc",
+        "author_note": "_No response_",
+        "expiry": {
+          "close": 1177000.0,
+          "session_date": "2026-12-24",
+          "return_rate": -0.559671
+        },
+        "expired_at": "2026-12-24T15:48:25.034833Z"
       }
     ]
   }
