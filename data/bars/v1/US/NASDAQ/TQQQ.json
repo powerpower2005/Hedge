@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "401bd63"
+    "commit": "589794b"
   },
-  "generated_at": "2026-12-24T02:59:11.356940Z",
+  "generated_at": "2026-12-24T08:20:43.249551Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
@@ -1044,7 +1044,7 @@
       "high": 53.84,
       "low": 51.21,
       "close": 53.72,
-      "volume": 60282112.0
+      "volume": 63473244.0
     }
   ],
   "finance_symbol": "NASDAQ:TQQQ"
