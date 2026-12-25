@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "824cfa0"
+    "commit": "221aebf"
   },
-  "generated_at": "2026-12-25T02:51:55.675953Z",
+  "generated_at": "2026-12-25T08:37:16.831063Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
@@ -172,7 +172,7 @@
       "high": 466.88,
       "low": 462.58,
       "close": 466.63,
-      "volume": 7254235.0
+      "volume": 7264203.0
     }
   ],
   "finance_symbol": "NASDAQ:MSFT"

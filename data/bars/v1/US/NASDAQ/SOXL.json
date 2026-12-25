@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "824cfa0"
+    "commit": "221aebf"
   },
-  "generated_at": "2026-12-25T02:51:55.678480Z",
+  "generated_at": "2026-12-25T08:37:16.832316Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
@@ -428,7 +428,7 @@
       "high": 40.6,
       "low": 37.94,
       "close": 38.77,
-      "volume": 113954827.0
+      "volume": 114507153.0
     }
   ],
   "finance_symbol": "NYSEARCA:SOXL"
