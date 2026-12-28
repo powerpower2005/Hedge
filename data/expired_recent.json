@@ -3,11 +3,11 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "fe34cf4"
+    "commit": "de9decd"
   },
-  "generated_at": "2026-12-27T06:36:34.603510Z",
+  "generated_at": "2026-12-28T09:21:41.178347Z",
   "data": {
-    "count": 6,
+    "count": 7,
     "picks": [
       {
         "id": 81,
@@ -518,6 +518,91 @@
           "return_rate": -0.559671
         },
         "expired_at": "2026-12-24T15:48:25.034833Z"
+      },
+      {
+        "id": 70,
+        "schema_version": "1.0.0",
+        "created_with": {
+          "engine_version": "1.0.0",
+          "rules_version": "1.0.7"
+        },
+        "created_at": "2026-06-29T08:17:35.554258Z",
+        "author": "chance0523",
+        "issue_number": 104,
+        "ticker": "TQQQ",
+        "country": "US",
+        "market": "NASDAQ",
+        "entry": {
+          "date": "2026-06-30",
+          "source": "google_sheets",
+          "price": 77.19
+        },
+        "target": {
+          "return_rate": 10.0,
+          "price": 849.09
+        },
+        "duration": {
+          "days": 180,
+          "deadline": "2026-12-27"
+        },
+        "status": {
+          "current": "expired",
+          "history": [
+            {
+              "status": "pending_entry",
+              "at": "2026-06-29T08:17:35.554258Z",
+              "engine_version": "1.0.0",
+              "reason": "initial_registration"
+            },
+            {
+              "status": "active",
+              "at": "2026-06-30T14:00:40.596464Z",
+              "engine_version": "1.0.0",
+              "reason": "entry_locked_first_judgment_close"
+            },
+            {
+              "status": "expired",
+              "at": "2026-12-28T09:21:41.177680Z",
+              "engine_version": "1.0.0",
+              "reason": "deadline_passed_without_achievement"
+            }
+          ]
+        },
+        "progress": {
+          "updated_at": "2026-12-28",
+          "current": {
+            "close": 54.49,
+            "return_rate": -0.29408
+          },
+          "highest": {
+            "close": 84.25,
+            "close_date": "2026-10-06",
+            "return_rate": 0.091463
+          },
+          "lowest": {
+            "close": 77.19,
+            "close_date": "2026-06-30",
+            "return_rate": 0.0
+          },
+          "distance_to_target": 10.29408,
+          "error_count": 0
+        },
+        "votes": {
+          "likes": 0,
+          "dislikes": 0,
+          "last_synced": "2026-06-29T08:17:35.554258Z"
+        },
+        "extensions": {
+          "entry_lock": "first_judgment_close"
+        },
+        "instrument_name": "ProShares UltraPro QQQ",
+        "author_note": "_No response_",
+        "expiry": {
+          "close": 54.49,
+          "session_date": "2026-12-27",
+          "return_rate": -0.29408
+        },
+        "expired_at": "2026-12-28T09:21:41.177786Z"
       }
     ]
   }
