@@ -3,16 +3,16 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "824cfa0"
+    "commit": "2fd96e0"
   },
-  "generated_at": "2026-12-25T02:51:55.677007Z",
+  "generated_at": "2026-12-29T04:31:33.385172Z",
   "instrument": {
     "country": "US",
     "market": "NASDAQ",
     "ticker": "MU"
   },
   "source": "google_sheets_googfinance",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-28",
   "bars": [
     {
       "date": "2026-07-06",
@@ -989,6 +989,14 @@
       "low": 755.28,
       "close": 760.19,
       "volume": 15601337.0
+    },
+    {
+      "date": "2026-12-28",
+      "open": 725.78,
+      "high": 752.88,
+      "low": 725.32,
+      "close": 746.26,
+      "volume": 23940888.0
     }
   ],
   "finance_symbol": "NASDAQ:MU"
