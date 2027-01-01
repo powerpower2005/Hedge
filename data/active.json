@@ -3,85 +3,12 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "d37e074"
+    "commit": "db4a2dd"
   },
-  "generated_at": "2027-01-01T03:25:31.818492Z",
+  "generated_at": "2027-01-01T09:19:06.542348Z",
   "data": {
-    "count": 3,
+    "count": 2,
     "picks": [
-      {
-        "id": 74,
-        "schema_version": "1.0.0",
-        "created_with": {
-          "engine_version": "1.0.0",
-          "rules_version": "1.0.7"
-        },
-        "created_at": "2026-07-03T11:09:45.760468Z",
-        "author": "cieske",
-        "issue_number": 113,
-        "ticker": "MU",
-        "country": "US",
-        "market": "NASDAQ",
-        "entry": {
-          "date": "2026-07-04",
-          "source": "google_sheets",
-          "price": 975.56
-        },
-        "target": {
-          "return_rate": 0.5,
-          "price": 1463.34
-        },
-        "duration": {
-          "days": 180,
-          "deadline": "2026-12-31"
-        },
-        "status": {
-          "current": "active",
-          "history": [
-            {
-              "status": "pending_entry",
-              "at": "2026-07-03T11:09:45.760468Z",
-              "engine_version": "1.0.0",
-              "reason": "initial_registration"
-            },
-            {
-              "status": "active",
-              "at": "2026-07-04T22:49:04.106282Z",
-              "engine_version": "1.0.0",
-              "reason": "entry_locked_first_judgment_close"
-            }
-          ]
-        },
-        "progress": {
-          "updated_at": "2026-12-31",
-          "current": {
-            "close": 680.03,
-            "return_rate": -0.302934
-          },
-          "highest": {
-            "close": 1097.39,
-            "close_date": "2026-10-01",
-            "return_rate": 0.124882
-          },
-          "lowest": {
-            "close": 975.56,
-            "close_date": "2026-07-04",
-            "return_rate": 0.0
-          },
-          "distance_to_target": 0.802934,
-          "error_count": 0
-        },
-        "votes": {
-          "likes": 0,
-          "dislikes": 0,
-          "last_synced": "2026-07-03T11:09:45.760468Z"
-        },
-        "extensions": {
-          "entry_lock": "first_judgment_close"
-        },
-        "instrument_name": "Micron Technology Inc",
-        "author_note": "마이크론 연말까지 존버(1500달러 목표), 현재 평단 1030"
-      },
       {
         "id": 84,
         "schema_version": "1.0.0",
@@ -126,7 +53,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-31",
+          "updated_at": "2027-01-01",
           "current": {
             "close": 33.7,
             "return_rate": -0.658388
@@ -199,7 +126,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2026-12-31",
+          "updated_at": "2027-01-01",
           "current": {
             "close": 457.31,
             "return_rate": -0.038174
