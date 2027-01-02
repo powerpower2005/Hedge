@@ -3,9 +3,9 @@
   "generator": {
     "name": "called-it",
     "version": "1.0.0",
-    "commit": "dce0ba4"
+    "commit": "38944b2"
   },
-  "generated_at": "2027-01-02T03:00:03.249270Z",
+  "generated_at": "2027-01-02T08:47:57.734023Z",
   "data": {
     "count": 2,
     "picks": [
@@ -53,7 +53,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2027-01-01",
+          "updated_at": "2027-01-02",
           "current": {
             "close": 33.7,
             "return_rate": -0.658388
@@ -126,7 +126,7 @@
           ]
         },
         "progress": {
-          "updated_at": "2027-01-01",
+          "updated_at": "2027-01-02",
           "current": {
             "close": 457.31,
             "return_rate": -0.038174
